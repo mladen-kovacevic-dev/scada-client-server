@@ -1,3 +1,5 @@
+> **FTN Novi Sad (PSI / E3) — Predmet:** **MIS** — *Mreže u infrastrukturnim sistemima*
+
 # SCADA Client–Server Telemetry & Control System
 
 A multi-component **.NET 10** networked SCADA simulation and monitoring system demonstrating hybrid **UDP + TCP socket communication** between a central SCADA Server and multiple concurrent simulated field devices (Solar Panels, Wind Turbines, Batteries, and Power Consumers).
